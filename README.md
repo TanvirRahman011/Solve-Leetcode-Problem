@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
@@ -31,4 +32,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
