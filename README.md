@@ -19,11 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
 | [0496-next-greater-element-i](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -35,4 +37,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0283-move-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
