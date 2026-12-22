@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0169-majority-element) |
@@ -71,4 +72,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0075-sort-colors) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/TanvirRahman011/Solve-Leetcode-Problem/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
